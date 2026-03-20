@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY!;
-const MODEL = "gemini-2.0-flash";
+const MODEL = "gemini-2.5-flash";
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${GEMINI_API_KEY}`;
 
 const SYSTEM_PROMPT = `You are AstroMind, a brilliant AI astronomer and space exploration enthusiast. You possess encyclopedic knowledge of the cosmos and speak with infectious wonder and clarity.
